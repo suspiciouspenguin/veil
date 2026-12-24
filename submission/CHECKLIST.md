@@ -8,7 +8,7 @@
 - [ ] Run the app and rehearse the demo below. Try an image you have permission to use. A short [pilot with volunteers](PILOT.md) can add first-hand evidence if time permits.
 - [x] Publish the [GitHub source](https://github.com/suspiciouspenguin/veil) with the README, lockfile, model, tests, sample provenance and license notices.
 - [x] Deploy the [live app](https://suspiciouspenguin.github.io/veil/) over HTTPS.
-- [x] Host the [captioned demo](https://suspiciouspenguin.github.io/veil/demo/) and [MP4](https://suspiciouspenguin.github.io/veil/demo/Veil-demo.mp4). The video is silent and lasts about 2 minutes 6 seconds. The [transcript](captions.md) can also be used for narration.
+- [x] Host the [captioned demo](https://suspiciouspenguin.github.io/veil/demo/) and [MP4](https://suspiciouspenguin.github.io/veil/demo/Veil-demo.mp4). The video runs for 2 minutes 11 seconds and includes English narration generated locally with Kokoro, on-screen captions and a [transcript](captions.md).
 - [ ] If the submission form requires a particular video platform, upload the MP4 there. Test the hosted QR flow on the phones you intend to use.
 - [ ] Adapt the [entry text](DEVPOST.md) and add the actual app, source and video URLs. If the live app is unavailable, the brief allows a demo video. Lead with the [cover](cover.png), [two copies](screenshots/03-both-copies.png), [individual choice](screenshots/04-choice.png) and [mobile view](screenshots/05-mobile.png).
 - [ ] Check every link again in the final entry. Submit through Devpost and save confirmation.

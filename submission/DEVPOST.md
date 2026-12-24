@@ -61,4 +61,4 @@ React, TypeScript, Vite, ONNX Runtime Web, YuNet, Tesseract.js, ZXing-C++, WebAs
 
 ## Development disclosure
 
-OpenAI Codex generated the implementation, tests, demo automation and draft documentation. The street photo was generated with OpenAI image generation. The event pass contains fictional details. Veil uses pretrained models locally. No custom training or field study was performed.
+OpenAI Codex generated the implementation, tests, demo automation and draft documentation. The English narration was synthesized locally with Kokoro. The street photo was generated with OpenAI image generation. The event pass contains fictional details. Veil uses pretrained models locally. No custom training or field study was performed.
