@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/engine/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.local
+.DS_Store
+
+deliverables/

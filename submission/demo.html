@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Watch Veil create two copies of one photo using each friend’s sharing choices."
+    />
+    <meta property="og:image" content="https://suspiciouspenguin.github.io/veil/demo/cover.png" />
+    <title>Veil demo — One photo, two audiences</title>
+    <link rel="icon" href="../veil.svg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8f9fb;
+        color: #1c1d26;
+        font:
+          500 1rem/1.5 system-ui,
+          sans-serif;
+      }
+      main {
+        width: min(100% - 32px, 1040px, 127vh);
+        margin: 0 auto 30px;
+      }
+      header,
+      footer,
+      a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      header,
+      footer {
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 17px 0;
+      }
+      header a:first-child {
+        font-size: 24px;
+        font-weight: 750;
+        letter-spacing: -0.05em;
+        color: #1c1d26;
+      }
+      a {
+        color: #5436cd;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 650;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      .button {
+        background: #6547ee;
+        color: white;
+        padding: 11px 18px;
+        border-radius: 10px;
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 8/5;
+        border-radius: 14px;
+        background: #141422;
+        box-shadow: 0 8px 30px #23234e12;
+      }
+      h1 {
+        font-size: clamp(20px, 3.2vw, 32px);
+        letter-spacing: -0.04em;
+        line-height: 1.2;
+        margin: 4px 0 16px;
+      }
+      p {
+        margin: 0;
+        color: #606474;
+        font-size: 14px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="../"><img src="../veil.svg" width="34" height="34" alt="" />Veil</a>
+        <a href="../" class="button">Try Veil ↗</a>
+      </header>
+      <h1>One photo. Two audiences. Everyone chooses.</h1>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="cover.png"
+        aria-label="Veil demo with on-screen captions"
+      >
+        <source src="Veil-demo.mp4" type="video/mp4" />
+        <a href="Veil-demo.mp4">Download the video</a>
+      </video>
+      <footer>
+        <p>2 min 6 sec · Silent demo with captions</p>
+        <nav aria-label="Resources">
+          <a href="https://github.com/suspiciouspenguin/veil/blob/main/submission/captions.md"
+            >Transcript</a
+          >
+          <a href="Veil-demo.mp4" download>Download MP4</a>
+          <a href="https://github.com/suspiciouspenguin/veil">Source code</a>
+        </nav>
+      </footer>
+    </main>
+  </body>
+</html>
